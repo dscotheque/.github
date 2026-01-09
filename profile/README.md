@@ -1,3 +1,3 @@
-# 🪩
-We are a group of scientists and engineers at the University of Washington's Information School.              
-We **D**o **S**cience with **CO**mputers! 
+# DSCO
+- 🔬 We are a group of faculty and students at the University of Washington's Information School.              
+- 🪩 We **D**o **S**cience with **CO**mputers! 
